@@ -1,0 +1,22 @@
+
+import Link from 'next/link';
+import Image from 'next/image';
+
+export default function MembershipPage() {
+    return (
+        <div className="min-h-screen flex items-center justify-center bg-gray-100 px-4">
+        <div className="max-w-md w-full text-center">
+            <h1 className="text-3xl font-bold text-gray-800 mb-4">Membership Page</h1>
+            <p className="text-lg text-gray-600 mb-8">
+            Welcome to the membership page. Here you can find information about our membership plans.
+            </p>
+            <Link 
+            href="/" 
+            className="px-6 py-3 bg-orange-600 text-white font-medium rounded-lg hover:bg-orange-500 transition-colors"
+            >
+            Back to Home
+            </Link>
+        </div>
+        </div>
+    );
+}
